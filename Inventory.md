@@ -1,4 +1,4 @@
-# Widgets that change which passage
+# Widgets that change which passage is displayed
 ## Hierarchical text navigation
 _To be backported from [scaife-viewer/scaife-viewer](https://github.com/scaife-viewer/scaife-viewer)_
 - Ancestors
