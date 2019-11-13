@@ -1,5 +1,5 @@
 # Widgets that change which passage is displayed
-<small>* denotes a new widget</small
+<small>* denotes a new widget</small>
 ## Hierarchical text navigation
 _To be backported from [scaife-viewer/scaife-viewer](https://github.com/scaife-viewer/scaife-viewer)_
 - Ancestors
