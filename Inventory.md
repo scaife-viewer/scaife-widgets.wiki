@@ -1,4 +1,5 @@
 # Widgets that change which passage is displayed
+<small>* denotes a new widget</small
 ## Hierarchical text navigation
 _To be backported from [scaife-viewer/scaife-viewer](https://github.com/scaife-viewer/scaife-viewer)_
 - Ancestors
@@ -19,16 +20,16 @@ _TBD_
 ## Export
 - Export Passage
 
-## Text display controls:
+## Text display controls
 - Text Size
- - Text Width
+- Text Width
 
-## Highlighting / Selection:
+## Highlighting / Selection
 - Text Mode
- -Highlight
+- Highlight
 
 ## Selection-based API calls:
-- Morphology
+- Morphology (_backport from [scaife-skeleton](https://github.com/scaife-viewer/scaife-skeleton/tree/master/src/components/widgets/morpheus)_)
 
 ## Passage-based API calls: (note these can be built out for both Perseus Scaife and ATLAS)
 - Word List
@@ -38,7 +39,7 @@ _TBD_
  - *Translations?
  - *Syntax Trees
  - *Audio?
- -*IIIF?
+ -*IIIF? (_backport from [scaife-skeleton](https://github.com/scaife-viewer/scaife-skeleton/tree/master/src/components/widgets/image)_)
 
 ## Overview / Visualisations
 - Birdseye visualisations
