@@ -40,7 +40,7 @@ _TBD_
  - *Translations?
  - *Syntax Trees
  - *Audio?
- -*IIIF? (_backport from [scaife-skeleton](https://github.com/scaife-viewer/scaife-skeleton/tree/master/src/components/widgets/image)_)
+ - *IIIF? (_backport from [scaife-skeleton](https://github.com/scaife-viewer/scaife-skeleton/tree/master/src/components/widgets/image)_)
 
 ## Overview / Visualisations
 - Birdseye visualisations
