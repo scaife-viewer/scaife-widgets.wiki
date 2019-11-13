@@ -21,8 +21,9 @@ _TBD_
 - Export Passage
 
 ## Text display controls
-- Text Size
-- Text Width
+- Text Size _(backport from [scaife-skeleton](https://github.com/scaife-viewer/scaife-skeleton/tree/master/src/components/widgets/text-size))_
+- Text Width _(backport from [scaife-skeleton](https://github.com/scaife-viewer/scaife-skeleton/tree/master/src/components/widgets/text-width))_
+
 
 ## Highlighting / Selection
 - Text Mode
