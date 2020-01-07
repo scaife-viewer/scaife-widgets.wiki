@@ -21,8 +21,8 @@ _TBD_
 - Export Passage _(backport from [scaife-viewer](https://github.com/scaife-viewer/scaife-viewer/blob/dev/static/src/js/reader/widgets/WidgetPassageExports.vue))_
 
 ## Text display controls
-- Text Size _(backport from [scaife-skeleton](https://github.com/scaife-viewer/scaife-skeleton/tree/master/src/components/widgets/text-size))_
-- Text Width _(backport from [scaife-skeleton](https://github.com/scaife-viewer/scaife-skeleton/tree/master/src/components/widgets/text-width))_
+- ~Text Size _(backport from [scaife-skeleton](https://github.com/scaife-viewer/scaife-skeleton/tree/master/src/components/widgets/text-size))_~
+- ~Text Width _(backport from [scaife-skeleton](https://github.com/scaife-viewer/scaife-skeleton/tree/master/src/components/widgets/text-width))_~
 
 
 ## Highlighting / Selection
