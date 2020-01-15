@@ -10,4 +10,6 @@
 - `npm publish --access public`
 
 ## Post-release
-Update the [[Inventory wiki page|Inventory]] to reflect the status of SV widgets.
+- Update the [[Inventory wiki page|Inventory]] to reflect the status of SV widgets.
+- Create a new Trello card to track hooking up a widget in `scaife-viewer/scaife-viewer`.
+
