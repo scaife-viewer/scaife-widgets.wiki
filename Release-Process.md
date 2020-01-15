@@ -8,3 +8,6 @@
 - `git push origin && git push origin --tags`
 - `npm login`
 - `npm publish --access public`
+
+## Post-release
+Update the [[Inventory wiki page|Inventory]] to reflect the status of SV widgets.
