@@ -15,8 +15,8 @@ _TBD_
 # Widgets that give further information about a passage
 ## Generic information:
 - CTS URN _(backport from [scaife-viewer](https://github.com/scaife-viewer/scaife-viewer/blob/dev/static/src/js/reader/widgets/WidgetPassageLinks.vue))_
-- *Work Metadata? (including credits)
-
+- *Work Metadata (including credits).
+  - Currently displays: Work title, work URN.
 ## Export
 - Export Passage _(backport from [scaife-viewer](https://github.com/scaife-viewer/scaife-viewer/blob/dev/static/src/js/reader/widgets/WidgetPassageExports.vue))_
 
